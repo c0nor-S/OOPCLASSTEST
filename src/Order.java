@@ -57,6 +57,7 @@ public class Order {
     }
 
     public void setTotalPrice(double totalPrice) {
+        totalPrice = price * quantity;
         this.totalPrice = totalPrice;
     }
 
